@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9396e4f] - 2026-12-31 12:57:00 IST
+
+- **Progression**: `684f913` --> `9396e4f`
+- **Old Commit Hash**: `684f913`
+- **New Commit Hash**: `9396e4f`
+- **Timestamp (IST)**: `2026-12-31 12:57:00 IST`
+- **Commit Message**: `project initalization`
+
+### Progression Summary
+Initialized the DyslexFont Studio Flutter application in Source-Code/ using the existing repository template without removing template files.
+Updated pubspec.yaml to rename the package to dyslexfont_studio and updated pubspec.lock with resolved dependencies.
+Renamed the root widget to DyslexFontStudioApp in lib/main.dart and lib/app.dart, and configured the 4-tab NavigationBar (Studio, Reader, Library, Guide).
+Updated test/widget_test.dart to verify DyslexFontStudioApp navigation rendering, with flutter analyze and flutter test passing.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__12-49-35.log records the session in Visual Studio Code on Application_03.
+It captures typing the 01.project initalization prompt to initialize DyslexFont Studio from the common template and verify it runs.
+It also shows running git add . and invoking the commit-progression-changelog-builder slash command with the commit message project initalization.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
@@ -26,6 +47,27 @@ A newer log, 2026-12-10__23-00-00.log, is empty, and no root keylogger/ logs exi
 
 ---
 
+## [9396e4f] - 2026-12-31 12:57:00 IST
+
+- **Progression**: `684f913` --> `9396e4f`
+- **Old Commit Hash**: `684f913`
+- **New Commit Hash**: `9396e4f`
+- **Timestamp (IST)**: `2026-12-31 12:57:00 IST`
+- **Commit Message**: `project initalization`
+
+### Progression Summary
+Initialized the DyslexFont Studio Flutter application in Source-Code/ using the existing repository template without removing template files.
+Updated pubspec.yaml to rename the package to dyslexfont_studio and updated pubspec.lock with resolved dependencies.
+Renamed the root widget to DyslexFontStudioApp in lib/main.dart and lib/app.dart, and configured the 4-tab NavigationBar (Studio, Reader, Library, Guide).
+Updated test/widget_test.dart to verify DyslexFontStudioApp navigation rendering, with flutter analyze and flutter test passing.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__12-49-35.log records the session in Visual Studio Code on Application_03.
+It captures typing the 01.project initalization prompt to initialize DyslexFont Studio from the common template and verify it runs.
+It also shows running git add . and invoking the commit-progression-changelog-builder slash command with the commit message project initalization.
+
+---
+
 ## [a46535e] - 2026-12-10 22:34:40 IST
 
 - **Progression**: `None (Initial Commit)` --> `a46535e`
@@ -45,5 +87,26 @@ keylogger/Windows/logs/ contains only .gitkeep; no promoted-keylogger .log exist
 The active keylogger is klog_main.exe (pid 11636) running from setup/keylogger/Windows/, writing to setup logs.
 Its newest log, 2026-12-10__22-20-26.log, records the VS Code edits and git add/commit typing behind this commit.
 No root-path keylog matched this commit; start the promoted keylogger/Windows copy to populate that folder.
+
+---
+
+## [9396e4f] - 2026-12-31 12:57:00 IST
+
+- **Progression**: `684f913` --> `9396e4f`
+- **Old Commit Hash**: `684f913`
+- **New Commit Hash**: `9396e4f`
+- **Timestamp (IST)**: `2026-12-31 12:57:00 IST`
+- **Commit Message**: `project initalization`
+
+### Progression Summary
+Initialized the DyslexFont Studio Flutter application in Source-Code/ using the existing repository template without removing template files.
+Updated pubspec.yaml to rename the package to dyslexfont_studio and updated pubspec.lock with resolved dependencies.
+Renamed the root widget to DyslexFontStudioApp in lib/main.dart and lib/app.dart, and configured the 4-tab NavigationBar (Studio, Reader, Library, Guide).
+Updated test/widget_test.dart to verify DyslexFontStudioApp navigation rendering, with flutter analyze and flutter test passing.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-31__12-49-35.log records the session in Visual Studio Code on Application_03.
+It captures typing the 01.project initalization prompt to initialize DyslexFont Studio from the common template and verify it runs.
+It also shows running git add . and invoking the commit-progression-changelog-builder slash command with the commit message project initalization.
 
 ---
